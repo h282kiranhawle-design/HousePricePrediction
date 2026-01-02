@@ -1,0 +1,11 @@
+import pandas as pd
+df=pd.read_csv("Student.csv")
+print("Sample Rows:")
+print(df.head())
+print("Dataset Shape")
+print(f"Rows:{df.shape[0]},Columns:{df.shape[1]}")
+print("Dataset Info")
+print(df.info())
+print("Summary Statistics")
+print(df.describe(include='all'))
+print(df.isnull().sum())
